@@ -1,6 +1,6 @@
 {
   "name": "fx-retry",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "pinwise fixture: a small upgrade used to test what happens when the base branch moves",
   "main": "src/index.js",
